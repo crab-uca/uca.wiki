@@ -10,8 +10,14 @@ sudo dpkg -i rocm-amdgpu-pro-opencl-dev*.deb
 ```
 * Install g++
 * Build sample code
-```
-g++ -I /opt/amdgpu-pro/include ./HelloWorld.cpp -o hw -L /opt/amdgpu-pro/lib/x86_64-linux-gnu -l OpenCL
-```
+
+    g++ -I /opt/amdgpu-pro/include ./HelloWorld.cpp -o hw -L /opt/amdgpu-pro/lib/x86_64-linux-gnu -l OpenCL
 
 # Analysis
+
+* Query platform
+
+    cl_int clGetPlatformIDs (cl_uint num_entries, cl_platform_id *platforms, cl_uint *num_platforms)
+
+  * _num_entries_ is the number of cl_platform_id entries that can be added to _platforms.
+  * If _platforms_ is not NULL, the _num_entries_ must be greater than zero.
