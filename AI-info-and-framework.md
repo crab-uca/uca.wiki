@@ -1,19 +1,23 @@
 This will describe AI and framework.
 
-### AI concept: 
- * Artificial intelligence (AI, also machine intelligence, MI)
- * Any device that perceives its environment and takes actions that maximize its chance of success at some goal.
- * Machine mimics "cognitive" functions that humans associate with other human minds, such as "learning" and "problem solving".
+## Basic concepts:
 
-### Machine learning concept:
- * Evolved from the study of pattern recognition and computational learning theory in artificial intelligence, machine learning explores the study and construction of algorithms that can learn from and make predictions on data – such algorithms overcome following strictly static program instructions by making data-driven predictions or ecisions, through building a model from sample inputs. 
+### AI: 
+  * AI is the broadest way to think about advanced, computer intelligence.
+  * "Every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it.", AI is described as this in 1956 at the Dartmouth Artificial Intelligence Conference.
 
-### Deep learning concept:
- * Deep learning (also known as deep structured learning or hierarchical learning) is part of a broader family of machine learning methods based on learning data representations, as opposed to task-specific algorithms. Learning can be supervised, partially supervised or unsupervised.
+### Machine learning:
+  * Machine learning is one subfield of AI. The core principle here is that machines take data and "learn" for themselves.
+  * ML systems can quickly apply knowledge and training from large data sets to excel at facial recognition, speech recognition, object recognition, translation, and many other tasks.
+  * Unlike hand-coding a software program with specific instructions to complete a task, ML allows a system to learn to recognize patterns on its own and make predictions.
 
-### Difference of AI/ML/DL
+### Deep learning:
+  * Deep learning is a subset of ML. It uses some ML techniques to solve real-world problems by tapping into **neural networks** that simulate human decision-making.
+  * Deep learning can be expensive, and requires massive datasets to train itself on. That's because there are a huge number of parameters that need to be understood by a learning algorithm, which can initially produce a lot of false-positives.
+  * For instance, a deep learning algorithm could be instructed to "learn" what a cat looks like. It would take a very massive data set of images for it to understand the very minor details that distinguish a cat from, say, a cheetah or a panther or a fox.
 
-### open-source framework:
+## Open-source framework
+
  1. Tensorflow:
  2. Torch:
  3. Theano:
