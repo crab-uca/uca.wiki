@@ -18,9 +18,19 @@ This will describe AI and framework.
 
 ## Open-source framework
 
- 1. Tensorflow:
- 2. Torch:
- 3. Theano:
- 4. Caffe:
- 5. CNTK:
- 6. etc
+### Introduction of frameworks
+  1. Tensorflow
+  2. Torch
+  3. Theano
+  4. Caffe
+  5. CNTK
+  6. etc
+
+### Comparision of frameworks
+  * https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software
+
+### Artificial neural network
+  1. CNN: Convolutional Neural Networks
+  2. RNN: Recurrent Neural Networks
+
+## OPENCL/CUDA
