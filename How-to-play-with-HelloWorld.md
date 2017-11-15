@@ -10,7 +10,9 @@ sudo dpkg -i rocm-amdgpu-pro-opencl-dev*.deb
 ```
 * Install g++
 * Build sample code
-    g++ -I /opt/amdgpu-pro/include ./HelloWorld.cpp -o hw -L /opt/amdgpu-pro/lib/x86_64-linux-gnu -l OpenCL
+```Shell
+g++ -I /opt/amdgpu-pro/include ./HelloWorld.cpp -o hw -L /opt/amdgpu-pro/lib/x86_64-linux-gnu -l OpenCL
+```
 
 # Analysis
 
@@ -55,13 +57,14 @@ Query context info, e.g. device buffer size
 ## Command queue
 
 ```C++
-cl_command_queue clCreateCommandQueueWithProperties(
-    cl_context context,
-    cl_device_id device,
-    const cl_queue_properties *properties,
-    cl_int *errcode_ret)
+cl_command_queue clCreateCommandQueue(cl_context context,
+                                      cl_device_id device, 
+                                      cl_command_queue_properties properties, 
+                                      cl_int *errcode_ret) 
+
 ```
-Create a command queue for a specific device
+Create a command queue for a specific device.
+Returns the command queue and errcode_ret is CL_SUCCEESS.
 
 ## Program
 
@@ -72,7 +75,12 @@ cl_program clCreateProgramWithSource(cl_context context,
                                      const size_t *lengths,
                                      cl_int *errcode_ret)
 ```
-Create a program with kernel source code as text string in __strings__ array
+Create a program with kernel source (OpenCL C) as text string in __strings__ array.
+* OpenCL C++ is not supported as an online-compiled kernel language through this interface.
+* `lengths` is an array with the number of each string(string length). If it's 0, its accompanying string is null-terminated.
+* `strings` is an `count` size pointer array, each of which is pointing to the kernel file.
+  - only one kernel source, `count` is 1
+  - strings could be read from iostream(std::ifstream, std::ostringstream) in C++.
 
 ```C++
 cl_int clBuildProgram(cl_program program,
@@ -84,12 +92,26 @@ cl_int clBuildProgram(cl_program program,
                           void *user_data),
                       void *user_data)
 ```
-Build the source code
+Build the source code or binary.
+* `device_list` is a pointer to a device list associated with `program`. If it's NULL, the `program` is built for all devices associated with `program`
 
 ```C++
 cl_kernel clCreateKernel(cl_program program,
                          const char *kernel_name,
                          cl_int *errcode_ret)
 ```
-Create a kernel in program object by function name declared with ____kernel__
+Create a kernel object in program object by function name declared with ____kernel__
+
+## Buffer Objects
+
+```C++
+cl_mem clCreateBuffer(cl_context context,
+                      cl_mem_flags flags,
+                      size_t size,
+                      void *host_ptr,
+                      cl_int *errcode_ret)
+```
+Create a buffer object in context.
+* `flags` is bit-filed to specify the buffer usage information.
+
 
