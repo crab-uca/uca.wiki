@@ -5,5 +5,9 @@ github help:
 
 * Info
   - [[AI info and framework | AI-info-and-framework]]
+
+* OpenCL Concepts
+  - [[OpenCL Concepts | OpenCL-Concepts]]
+  
 * Sample Code
   - [[How to play with HelloWorld | How-to-play-with-HelloWorld]]
