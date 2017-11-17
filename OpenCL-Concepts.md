@@ -20,7 +20,7 @@
 * Context
   * the environment within which the kernels execute and the domain in which synchronization and memory management is defined
   * the context includes:
-            a set of devices
-            the memory accessible to those devices
-            memory attributes
-            one or more command queues
+    * a set of devices
+    * the memory accessible to those devices
+    * memory attributes
+    * one or more command queues per device
