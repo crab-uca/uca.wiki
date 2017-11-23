@@ -1,3 +1,20 @@
+## procedure in Host side
+
+1. Get a list of available platforms
+1. Select device
+1. Create Context
+1. Create command queue
+1. Create memory objects
+1. Read kernel file
+1. Create program object
+1. Compile kernel
+1. Create kernel object
+1. Set kernel arguments
+1. Execute kernel (Enqueue task)
+1. Read memory object
+1. Free objects
+
+
 ## Platform and Device
 ```C++
 cl_int clGetPlatformIDs (cl_uint num_entries, cl_platform_id *platforms, cl_uint *num_platforms)
