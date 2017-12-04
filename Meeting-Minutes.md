@@ -1,3 +1,20 @@
+# 2017-12-04
+
+* todo:
+  * setup env
+  * task assignment about "OpenCL programming guide"
+    - About 10 pages/person/week, topic
+    - Chapter 3: platform/device/context
+    - Platform: @le
+    - Device: @xiaojie
+    - Context: @jerry
+  * Case study
+    - the case in book may be not suitable for us now
+    - find cases for current status
+    - good example: try to implement by different method
+  * C++:
+    - Study in daily work
+
 # 2017-11-15
 
 * Done: share info
