@@ -1,3 +1,12 @@
+# 2017-12-13
+
+* todo:
+  * NDRange parameter settings, from Convolution.cpp @Jerry
+  * platform related to SDK or hardware device(AMD, NV, Intel)?
+  * Programs and kernels
+    - Program Objects @Xiaojie, Le
+    - Kernel Objects @Jerry
+
 # 2017-12-04
 
 * todo:
