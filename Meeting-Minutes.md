@@ -7,6 +7,14 @@
     - Program Objects @Xiaojie, Le
     - Kernel Objects @Jerry
 
+Mac Intel gpu with 2 dimensions
+22 35 39 41 26 42 
+21 31 43 48 48 43 
+27 31 35 31 37 42 
+25 27 26 34 38 30 
+22 19 16 9 17 23 
+16 10 6 0 12 11 
+
 # 2017-12-04
 
 * todo:
