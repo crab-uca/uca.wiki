@@ -1,3 +1,10 @@
+# 2017-12-18
+
+* todo:
+  * memory obj, creating buffer and sub-buffer @xiaojie
+  * querying, mapping buffer and sub-buffer @ma-le
+  * reading, writing and copying buffer and sub-buffer @jerry
+
 # 2017-12-13
 
 * todo:
