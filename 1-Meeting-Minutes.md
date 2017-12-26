@@ -1,8 +1,11 @@
 # 2017-12-26
-* todo
+* study
   * Image and Sampler overview + Create Image object @Le
   * Create Sampler obj + OCL func @Jerry
   * Transfer image obj @xiaojie
+* todo
+  * Summarize in github
+  * what's non-uniform work-groups @Xiaojie
 
 # 2017-12-18
 
