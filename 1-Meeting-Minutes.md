@@ -1,3 +1,9 @@
+# 2017-12-26
+* todo
+  * Image and Sampler overview + Create Image object @Le
+  * Create Sampler obj + OCL func @Jerry
+  * Transfer image obj @xiaojie
+
 # 2017-12-18
 
 * todo:
