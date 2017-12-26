@@ -6,6 +6,7 @@
 * todo
   * Summarize in github
   * what's non-uniform work-groups @Xiaojie
+  * readBufferRec @Jerry
 
 # 2017-12-18
 
