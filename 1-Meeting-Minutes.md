@@ -1,3 +1,15 @@
+# 2018-01-02
+* study
+  * event and command queue @xiaojie
+  * event obj, generate events, event impacts @Le
+  * using event for profiling, event in kernel, event outside ocl @Jerry
+* todo
+  * Summarize in github
+    - create wiki page for all
+  * what's non-uniform work-groups @Xiaojie
+  * readBufferRec @Jerry
+    - submit the code
+
 # 2017-12-26
 * study
   * Image and Sampler overview + Create Image object @Le
