@@ -3,6 +3,8 @@
   * overview, querying, inializing @Le
   * create OCL buffer/image @Xiaojie
   * sync @Jerry
+* todo
+  * What's marker event doing for? @Xiaojie
 
 # 2018-01-02
 * study
