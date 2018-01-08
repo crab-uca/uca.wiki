@@ -1,3 +1,9 @@
+# 2018-01-08
+* study
+  * overview, querying, inializing @Le
+  * create OCL buffer/image @Xiaojie
+  * sync @Jerry
+
 # 2018-01-02
 * study
   * event and command queue @xiaojie
