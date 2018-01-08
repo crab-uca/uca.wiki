@@ -5,6 +5,7 @@
   * sync @Jerry
 * todo
   * What's marker event doing for? @Xiaojie
+  * If device could wait for user event? @Le
 
 # 2018-01-02
 * study
