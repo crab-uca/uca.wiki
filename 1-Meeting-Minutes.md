@@ -1,4 +1,4 @@
-# 2018-01-015
+# 2018-01-15
 * study
   * Sobel Edge Detection Filter
 * todo
