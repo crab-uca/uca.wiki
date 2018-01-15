@@ -1,3 +1,8 @@
+# 2018-01-015
+* study
+  * Sobel Edge Detection Filter
+* todo
+  * sync @Jerry
 # 2018-01-08
 * study
   * overview, querying, inializing @Le
